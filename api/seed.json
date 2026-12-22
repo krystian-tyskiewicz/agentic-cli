@@ -1,0 +1,18 @@
+{
+  "members": [
+    { "id": "m1", "name": "Anna Kowalska", "email": "anna@gym.test", "password": "demo123" },
+    { "id": "m2", "name": "Bob Nowak", "email": "bob@gym.test", "password": "demo123" },
+    { "id": "m3", "name": "Carla Wiśniewska", "email": "carla@gym.test", "password": "demo123" }
+  ],
+  "classes": [
+    { "id": "c1", "name": "Morning Yoga", "trainer": "Ola", "capacity": 10 },
+    { "id": "c2", "name": "HIIT", "trainer": "Marek", "capacity": 12 },
+    { "id": "c3", "name": "Spinning", "trainer": "Kasia", "capacity": 15 },
+    { "id": "c4", "name": "Boxing Basics", "trainer": "Tomek", "capacity": 8 },
+    { "id": "c5", "name": "Pilates", "trainer": "Ola", "capacity": 10 }
+  ],
+  "bookings": [
+    { "id": "b1", "memberId": "m1", "classId": "c1" },
+    { "id": "b2", "memberId": "m2", "classId": "c3" }
+  ]
+}

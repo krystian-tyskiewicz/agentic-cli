@@ -1,0 +1,11 @@
+{
+  "name": "agentic-cli-gym-demo",
+  "private": true,
+  "description": "Demo of an agent-first CLI on top of a tiny gym-classes API",
+  "workspaces": ["api", "cli"],
+  "scripts": {
+    "up": "docker compose up --build",
+    "seed": "docker compose run --rm api npm run seed",
+    "test": "npm test --workspaces"
+  }
+}

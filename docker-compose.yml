@@ -1,0 +1,13 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "3000:3000"
+    environment:
+      JWT_SECRET: dev-secret
+      DATA_FILE: /data/data.json
+    volumes:
+      - gym-data:/data
+
+volumes:
+  gym-data:
